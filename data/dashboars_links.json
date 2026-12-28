@@ -1,0 +1,19 @@
+{
+    "links": [
+        {
+            "index": 7,
+            "text": "Экология",
+            "href": "https://open.etu.ru/courses/course-v1:kafedra-inzhenernoy-zashity-okruzhayushey-sredy+ECO+fall_2026/course/"
+        },
+        {
+            "index": 9,
+            "text": "Курс общей физики. 1 семестр",
+            "href": "https://open.etu.ru/courses/course-v1:kafedra-fiziki+FIZIKA1+fall_2026/course/"
+        },
+        {
+            "index": 11,
+            "text": "Обучение служением",
+            "href": "https://open.etu.ru/courses/course-v1:kafedra-so+SL-001+fall_2026/course/"
+        }
+    ]
+}
